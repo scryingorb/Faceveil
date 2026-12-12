@@ -41,7 +41,7 @@ TypeScript, React, Vite, MediaPipe Tasks Vision, Canvas, MediaRecorder, and Capa
 3. Run:
 
    ```powershell
-   npm.cmd install
+   npm.cmd ci
    npm.cmd run dev
    ```
 
@@ -73,13 +73,13 @@ On a phone, **Take photo** and **Record video** open the device camera when supp
 
 ## Run the Android app on your phone
 
-Install [Node.js 22 or later](https://nodejs.org/en/download) and [Android Studio](https://developer.android.com/studio), including the Android SDK. Android Studio's **Tools → SDK Manager** should have Android 16 (API 36) installed. You do not need to install Java separately.
+Install [Node.js 22.12 or later](https://nodejs.org/en/download) and [Android Studio](https://developer.android.com/studio), including the Android SDK. Android Studio's **Tools → SDK Manager** should have Android 16 (API 36) installed. You do not need to install Java separately.
 
 1. In VS Code, open the **Faceveil repo folder** (the one containing `package.json`). If you already have an older checkout, run `git pull origin main` first.
 2. In a new PowerShell terminal, run:
 
    ```powershell
-   npm.cmd install
+   npm.cmd ci
    npm.cmd run android:sync
    npm.cmd run android:open
    ```
